@@ -20,13 +20,17 @@ I build and ship the AI systems behind both businesses including a fine-tuned vi
 
 ## 🧰 Stack
 
-**Languages:** Python · TypeScript / JavaScript (React) · SQL
+**Languages:** Python · TypeScript · SQL
 
 **AI Engineering:** PyTorch · Hugging Face Transformers & Hub · VLM fine-tuning (Florence-2) · LangGraph · LangChain · Pydantic AI · Claude Code · LLM APIs (Anthropic, OpenAI) · prompt engineering · LLM evals · Pydantic
 
-**Serving & MLOps:** RunPod Serverless · Docker · GitHub Actions CI · Weights & Biases · GCP (Cloud Run, Secret Manager) · FastAPI · Flask · Streamlit · pytest
+**Serving & MLOps:** RunPod Serverless · Docker · GitHub Actions CI · Weights & Biases · GCP (Cloud Run, Cloud SQL, Cloud Storage, IAP, Cloud Logging & Monitoring, Secret Manager) · FastAPI · Flask · Streamlit
 
-**Data:** Pandas · NumPy · scikit-learn · Jupyter Notebooks
+**Web:** React · Vite · Tailwind CSS · OpenAPI-generated TypeScript types
+
+**Data:** PostgresSQL · Pandas · NumPy · scikit-learn · Jupyter Notebooks
+
+**Testing & tooling:** pytest · Vitest · uv · Ruff · Pyright
 
 ## 📫 Elsewhere
 
